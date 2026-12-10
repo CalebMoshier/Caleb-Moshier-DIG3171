@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Lost in Transmission</title>
+</head>
+<body>
+<tw-storydata creator="Twine" creator-version="2.10.0" format="Harlowe" format-version="3.3.9" ifid="2D4827B4-B597-4607-A283-4E9410BE96E4" name="Lost in Transmission - A Day on the AV Crew" options="" startnode="1" hidden>
+<style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">
+tw-story {
+  background-color: black;
+  color: white;
+  font-family: Georgia, serif;
+}
+</style>
+<script role="script" id="twine-user-script" type="text/twine-javascript"></script>
+
+<tw-passagedata name="Start" pid="1" position="100,50" size="100,100" tags="start">(set: $score to 0)
+
+## The morning shift
+
+7:55 AM. You are the lead AV technician at a university, working with Jordan, an audio technician, and Sam, a video engineer.
+
+Jordan calls over the radio: “Room 104 is having audio problems. Can you take a look?”
+
+Six service calls await you today. Your goal is to keep classes running while ensuring that students can hear, understand and participate.
+
+No audio or timer required. Your score is a fictional game mechanic.
+
+[[Begin your shift-&gt;The lecture hall of echoes]]
+
+[[What is this game based on?-&gt;Research]]</tw-passagedata>
+
+<tw-passagedata name="The lecture hall of echoes" pid="2" position="100,250" size="100,100" tags="">//CALL 1 OF 6 · ACCESS SCORE: $score / 12//
+
+## The lecture hall of echoes
+
+08:00 · Lecture hall
+
+The professor is speaking, but the room echoes and words are difficult to distinguish from the back row.
+
+Maya waves you over. “I can hear him, but I can’t understand everything.” The professor asks whether you can turn up the volume.
+
+[[Give the speakers a little more volume-&gt;Louder, but not clearer]]
+
+[[Get the mic closer and listen from Maya’s seat-&gt;A clearer lecture]]
+
+[[Find Maya a quieter seat near the front-&gt;A temporary solution]]</tw-passagedata>
+
+<tw-passagedata name="Louder, but not clearer" pid="3" position="300,350" size="100,100" tags="">//CALL 1 OF 6 · ACCESS SCORE: $score / 12//
+
+## Louder, but not clearer
+
+08:02 · Lecture hall
+
+The speakers are louder, but the echo remains. Maya still has to ask a classmate what the professor said.
+
+Sam confirms that the problem is not simply the volume.
+
+//Access points: +0 / 2 · Behind the scenes: Loudness versus clarity — Minelli et al.; Jiang//
+
+[[Answer the next radio call-&gt;The disappearing microphone]]</tw-passagedata>
+
+<tw-passagedata name="A clearer lecture" pid="4" position="500,350" size="100,100" tags="">(set: $score to $score + 2)
+
+//CALL 1 OF 6 · ACCESS SCORE: $score / 12//
+
+## A clearer lecture
+
+08:02 · Lecture hall
+
+You reposition the microphone, turn off an unnecessary fan and check speaker coverage from the back row.
+
+Maya confirms that she can follow the lecture more easily. Jordan notes the room for further acoustic evaluation.
+
+//Access points: +2 / 2 · Behind the scenes: Speech intelligibility — Mealings; Minelli et al.; Mercugliano et al.//
+
+[[Answer the next radio call-&gt;The disappearing microphone]]</tw-passagedata>
+
+<tw-passagedata name="A temporary solution" pid="5" position="700,350" size="100,100" tags="">(set: $score to $score + 1)
+
+//CALL 1 OF 6 · ACCESS SCORE: $score / 12//
+
+## A temporary solution
+
+08:02 · Lecture hall
+
+Maya moves closer and catches more of the lecture. Another student at the back cannot easily change seats.
+
+You have helped one student, but the room still needs work.
+
+//Access points: +1 / 2 · Behind the scenes: Equitable access — Mealings//
+
+[[Answer the next radio call-&gt;The disappearing microphone]]</tw-passagedata>
+
+<tw-passagedata name="The disappearing microphone" pid="6" position="100,530" size="100,100" tags="">//CALL 2 OF 6 · ACCESS SCORE: $score / 12//
+
+## The disappearing microphone
+
+08:12 · Lecture hall
+
+“Your next exam will cover—” Silence. “—and the second chapter.” The wireless microphone cuts out again.
+
+Jordan checks the receiver. “We’re losing signal. Should I reboot it?” The professor is waiting to continue.
+
+[[Reboot the receiver-&gt;A familiar reboot]]
+
+[[Let the professor project while Jordan checks the signal-&gt;Making do without a microphone]]
+
+[[Hand over the wired spare and have Jordan trace the fault-&gt;A reliable backup]]</tw-passagedata>
+
+<tw-passagedata name="A familiar reboot" pid="7" position="300,630" size="100,100" tags="">//CALL 2 OF 6 · ACCESS SCORE: $score / 12//
+
+## A familiar reboot
+
+08:14 · Lecture hall
+
+The receiver restarts, but the microphone continues to cut out. A student asks which chapters will be on the exam.
+
+The underlying problem remains.
+
+//Access points: +0 / 2 · Behind the scenes: Troubleshooting — AV practice//
+
+[[Head to the online class-&gt;An unexpected guest: the air conditioner]]</tw-passagedata>
+
+<tw-passagedata name="Making do without a microphone" pid="8" position="500,630" size="100,100" tags="">(set: $score to $score + 1)
+
+//CALL 2 OF 6 · ACCESS SCORE: $score / 12//
+
+## Making do without a microphone
+
+08:14 · Lecture hall
+
+The professor speaks louder while Jordan investigates. Students in the front can follow, but those farther away miss parts of the instructions.
+
+//Access points: +1 / 2 · Behind the scenes: Continuity — AV practice//
+
+[[Head to the online class-&gt;An unexpected guest: the air conditioner]]</tw-passagedata>
+
+<tw-passagedata name="A reliable backup" pid="9" position="700,630" size="100,100" tags="">(set: $score to $score + 2)
+
+//CALL 2 OF 6 · ACCESS SCORE: $score / 12//
+
+## A reliable backup
+
+08:14 · Lecture hall
+
+You provide a wired microphone while Jordan investigates the wireless signal. The professor repeats the exam instructions.
+
+Sam reminds the team why keeping a wired spare is worthwhile.
+
+//Access points: +2 / 2 · Behind the scenes: Preparation and recovery — AV practice//
+
+[[Head to the online class-&gt;An unexpected guest: the air conditioner]]</tw-passagedata>
+
+<tw-passagedata name="An unexpected guest: the air conditioner" pid="10" position="100,810" size="100,100" tags="">//CALL 3 OF 6 · ACCESS SCORE: $score / 12//
+
+## An unexpected guest: the air conditioner
+
+10:00 · Online class
+
+Eli sends a chat message: “I’ve replayed this three times. Is she saying cell division?”
+
+The instructor is using a laptop microphone across the room, near an air vent. Sam checks the remote audio feed and confirms the background noise.
+
+[[Move a microphone closer and test the actual stream-&gt;Improving the source]]
+
+[[Have Eli turn up the playback volume-&gt;More volume, same problem]]
+
+[[Suggest headphones so Eli can block out distractions-&gt;Headphones help, to a point]]</tw-passagedata>
+
+<tw-passagedata name="Improving the source" pid="11" position="300,910" size="100,100" tags="">(set: $score to $score + 2)
+
+//CALL 3 OF 6 · ACCESS SCORE: $score / 12//
+
+## Improving the source
+
+10:03 · Online class
+
+You move a microphone closer to the instructor, adjust the level and listen to the stream from a student device. The instructor’s voice is much clearer.
+
+Eli writes, “Much better. Thanks!”
+
+//Access points: +2 / 2 · Behind the scenes: Listening effort and fatigue — Mutlu and Yüksel//
+
+[[Check the recording-&gt;An unfortunate caption]]</tw-passagedata>
+
+<tw-passagedata name="More volume, same problem" pid="12" position="500,910" size="100,100" tags="">//CALL 3 OF 6 · ACCESS SCORE: $score / 12//
+
+## More volume, same problem
+
+10:03 · Online class
+
+Eli increases the playback volume. The air vent becomes louder along with the instructor’s voice, and the words are still difficult to distinguish.
+
+//Access points: +0 / 2 · Behind the scenes: Audio level — Jiang//
+
+[[Check the recording-&gt;An unfortunate caption]]</tw-passagedata>
+
+<tw-passagedata name="Headphones help, to a point" pid="13" position="700,910" size="100,100" tags="">(set: $score to $score + 1)
+
+//CALL 3 OF 6 · ACCESS SCORE: $score / 12//
+
+## Headphones help, to a point
+
+10:03 · Online class
+
+Headphones reduce distractions around Eli, but the air vent is still audible in the recording. They cannot recover words that the microphone missed.
+
+//Access points: +1 / 2 · Behind the scenes: Listening effort — Mutlu and Yüksel//
+
+[[Check the recording-&gt;An unfortunate caption]]</tw-passagedata>
+
+<tw-passagedata name="An unfortunate caption" pid="14" position="100,1090" size="100,100" tags="">//CALL 4 OF 6 · ACCESS SCORE: $score / 12//
+
+## An unfortunate caption
+
+10:20 · Online class
+
+Automatic captions have turned “mitosis” into “my toes.” More importantly, part of the assignment instructions is missing after an audio dropout.
+
+The instructor needs the recording posted before her next meeting. Eli has an assignment due tonight.
+
+[[Post it with automatic captions for now-&gt;Available, but incomplete]]
+
+[[Upload the original video as it is-&gt;Missing information]]
+
+[[Ask the instructor to help fix the captions and recap the missing instructions-&gt;Correcting the recording]]</tw-passagedata>
+
+<tw-passagedata name="Available, but incomplete" pid="15" position="300,1190" size="100,100" tags="">(set: $score to $score + 1)
+
+//CALL 4 OF 6 · ACCESS SCORE: $score / 12//
+
+## Available, but incomplete
+
+10:23 · Online class
+
+The recording is available quickly, and the captions help in places. However, Eli is confused by the incorrect terminology and still needs the missing instructions.
+
+//Access points: +1 / 2 · Behind the scenes: Accessible alternatives — AV practice//
+
+[[Go to the hybrid classroom-&gt;One classroom, two audiences]]</tw-passagedata>
+
+<tw-passagedata name="Missing information" pid="16" position="500,1190" size="100,100" tags="">//CALL 4 OF 6 · ACCESS SCORE: $score / 12//
+
+## Missing information
+
+10:23 · Online class
+
+The recording goes up on time. Eli searches through the missing section before asking a classmate for the assignment instructions.
+
+The student is left to work around the technical issue.
+
+//Access points: +0 / 2 · Behind the scenes: Accessible alternatives — AV practice//
+
+[[Go to the hybrid classroom-&gt;One classroom, two audiences]]</tw-passagedata>
+
+<tw-passagedata name="Correcting the recording" pid="17" position="700,1190" size="100,100" tags="">(set: $score to $score + 2)
+
+//CALL 4 OF 6 · ACCESS SCORE: $score / 12//
+
+## Correcting the recording
+
+10:25 · Online class
+
+You ask the professor for the missing instructions, correct the relevant captions and attach a written recap.
+
+Eli now has the information needed to start the assignment.
+
+//Access points: +2 / 2 · Behind the scenes: Accessible alternatives — AV practice//
+
+[[Go to the hybrid classroom-&gt;One classroom, two audiences]]</tw-passagedata>
+
+<tw-passagedata name="One classroom, two audiences" pid="18" position="100,1370" size="100,100" tags="">//CALL 5 OF 6 · ACCESS SCORE: $score / 12//
+
+## One classroom, two audiences
+
+13:00 · Hybrid class
+
+Alex, joining remotely, hears the professor’s answers but not the questions from classmates. A second laptop begins feeding the room audio back into the call.
+
+Sam identifies the echo. The discussion is already underway.
+
+[[Raise the professor’s microphone level-&gt;Only half the conversation]]
+
+[[Disconnect the extra audio feed and test both sides of the conversation-&gt;Connecting both audiences]]
+
+[[Mute the remote side until the discussion is over-&gt;A quiet but disconnected classroom]]</tw-passagedata>
+
+<tw-passagedata name="Only half the conversation" pid="19" position="300,1470" size="100,100" tags="">(set: $score to $score + 1)
+
+//CALL 5 OF 6 · ACCESS SCORE: $score / 12//
+
+## Only half the conversation
+
+13:03 · Hybrid class
+
+Alex hears the professor more clearly, but still misses questions from classmates.
+
+A message appears in the chat: “Sorry, what question are we answering?”
+
+//Access points: +1 / 2 · Behind the scenes: Two-way participation — AV practice//
+
+[[One last call-&gt;Five minutes to class]]</tw-passagedata>
+
+<tw-passagedata name="Connecting both audiences" pid="20" position="500,1470" size="100,100" tags="">(set: $score to $score + 2)
+
+//CALL 5 OF 6 · ACCESS SCORE: $score / 12//
+
+## Connecting both audiences
+
+13:03 · Hybrid class
+
+Sam disconnects the duplicate audio feed. You check echo cancellation and ask the professor to repeat questions that are asked off-mic.
+
+Alex asks a question, and students in the room respond.
+
+//Access points: +2 / 2 · Behind the scenes: Two-way communication — AV practice//
+
+[[One last call-&gt;Five minutes to class]]</tw-passagedata>
+
+<tw-passagedata name="A quiet but disconnected classroom" pid="21" position="700,1470" size="100,100" tags="">//CALL 5 OF 6 · ACCESS SCORE: $score / 12//
+
+## A quiet but disconnected classroom
+
+13:03 · Hybrid class
+
+The echo stops, but Alex can no longer speak to the class. Alex raises a virtual hand that goes unnoticed.
+
+The technical problem is gone, but remote participation has suffered.
+
+//Access points: +0 / 2 · Behind the scenes: Equitable participation — AV practice//
+
+[[One last call-&gt;Five minutes to class]]</tw-passagedata>
+
+<tw-passagedata name="Five minutes to class" pid="22" position="100,1650" size="100,100" tags="">//CALL 6 OF 6 · ACCESS SCORE: $score / 12//
+
+## Five minutes to class
+
+15:55 · Review session
+
+A student approaches you before an exam review: “The assistive listening receiver isn’t working. I need it for this session.”
+
+The professor is ready to start. Jordan has spare equipment, and Sam is at the rack. How do you respond?
+
+[[Let the professor start while you work on it-&gt;Right on schedule]]
+
+[[Offer a closer seat and written notes as a temporary option-&gt;A partial solution]]
+
+[[Ask for a short pause, split up troubleshooting and confirm the student can follow-&gt;Three minutes well spent]]</tw-passagedata>
+
+<tw-passagedata name="Right on schedule" pid="23" position="300,1750" size="100,100" tags="">//CALL 6 OF 6 · ACCESS SCORE: $score / 12//
+
+## Right on schedule
+
+16:00 · Review session
+
+The professor begins on time. The student misses the first set of exam tips while you troubleshoot.
+
+The class started on schedule, but not everyone could follow it.
+
+//Access points: +0 / 2 · Behind the scenes: Equitable access — AV practice//
+
+[[Clock out-&gt;Debrief]]</tw-passagedata>
+
+<tw-passagedata name="A partial solution" pid="24" position="500,1750" size="100,100" tags="">(set: $score to $score + 1)
+
+//CALL 6 OF 6 · ACCESS SCORE: $score / 12//
+
+## A partial solution
+
+16:00 · Review session
+
+You offer notes and a closer seat. The student explains that neither replaces the listening receiver for them.
+
+You still need to find an effective solution.
+
+//Access points: +1 / 2 · Behind the scenes: Equitable access — AV practice//
+
+[[Clock out-&gt;Debrief]]</tw-passagedata>
+
+<tw-passagedata name="Three minutes well spent" pid="25" position="700,1750" size="100,100" tags="">(set: $score to $score + 2)
+
+//CALL 6 OF 6 · ACCESS SCORE: $score / 12//
+
+## Three minutes well spent
+
+16:03 · Review session
+
+Jordan provides a tested spare while Sam checks the audio feed. You confirm with the student that the receiver works before the professor begins.
+
+The review starts a few minutes late, with the student able to participate.
+
+//Access points: +2 / 2 · Behind the scenes: Accessibility and teamwork — AV practice//
+
+[[Clock out-&gt;Debrief]]</tw-passagedata>
+
+<tw-passagedata name="Debrief" pid="26" position="100,2020" size="100,100" tags="">//CALL 6 OF 6 · ACCESS SCORE: $score / 12//
+
+## End of the shift
+
+17:00 · AV office
+
+You and the team review the day’s service calls and the outcomes for students.
+
+Keeping the equipment running is only part of the job. The real measure of success is whether students could access the lesson.
+
+(if: $score &gt;= 10)[ [[See how the day went-&gt;Every Voice Matters]] ](else-if: $score &gt;= 6)[ [[See how the day went-&gt;A Lesson Partially Lost]] ](else:)[ [[See how the day went-&gt;Lost in Transmission]] ]</tw-passagedata>
+
+<tw-passagedata name="Every Voice Matters" pid="27" position="300,2020" size="100,100" tags="">## Every Voice Matters
+
+Your team resolved most issues while prioritizing students’ ability to learn. Jordan and Sam document the faults and prepare for tomorrow’s classes.
+
+You have done more than fix equipment. You have made the classroom more accessible.
+
+These fictional outcomes illustrate possible consequences, not measured research findings.
+
+''Final access score: $score / 12''
+
+[[Explore the research-&gt;Research]]
+
+[[Try another shift-&gt;Start]]</tw-passagedata>
+
+<tw-passagedata name="A Lesson Partially Lost" pid="28" position="500,2020" size="100,100" tags="">## A Lesson Partially Lost
+
+Most classes continued, but some students had to work around audio and accessibility issues.
+
+Your team reviews the calls and identifies improvements for tomorrow. The equipment may be working, but there is still room to improve the learning experience.
+
+These fictional outcomes illustrate possible consequences, not measured research findings.
+
+''Final access score: $score / 12''
+
+[[Explore the research-&gt;Research]]
+
+[[Try another shift-&gt;Start]]</tw-passagedata>
+
+<tw-passagedata name="Lost in Transmission" pid="29" position="700,2020" size="100,100" tags="">## Lost in Transmission
+
+Classes went ahead, but your inbox contains requests for missed instructions and clearer recordings.
+
+Jordan asks whether the team should rethink how it measures a successful service call. Tomorrow, the student experience needs to come first.
+
+These fictional outcomes illustrate possible consequences, not measured research findings.
+
+''Final access score: $score / 12''
+
+[[Explore the research-&gt;Research]]
+
+[[Try another shift-&gt;Start]]</tw-passagedata>
+
+<tw-passagedata name="Research" pid="30" position="900,2020" size="100,100" tags="">## Behind the story
+
+Mealings (2023), Minelli et al. (2022) and Mercugliano et al. (2025): classroom acoustics, intelligibility and student well-being.
+
+Mutlu and Yüksel (2025): online listening effort and fatigue.
+
+Jiang (2022): increasing volume alone does not necessarily improve learning.
+
+Technical scenarios illustrate professional AV practice. Full MLA citations and the abstract are on the Research Project page.
+
+[[Return to the beginning-&gt;Start]]
+
+&lt;a href="research-project.html"&gt;Research Project page and full citations&lt;/a&gt;</tw-passagedata>
+</tw-storydata>
+</body>
+</html>
